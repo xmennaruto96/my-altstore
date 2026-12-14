@@ -113,18 +113,18 @@
       "tintColor": "#0784FC",
       "screenshotURLs": [],
       "version": "3.8.15",
-      "versionDate": "2026-12-05T05:58:10Z",
-      "versionDescription": "[pre-release] **Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1).",
+      "versionDate": "2026-12-14T02:54:47Z",
+      "versionDescription": "[pre-release] **Commit:** [5c4900e1f20d802c043646f55c93c66dcd131db0](https://github.com/LiveContainer/LiveContainer/commit/5c4900e1f20d802c043646f55c93c66dcd131db0)\n**Message:** fix #1794\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/49201207089/attempts/1).",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-      "size": 3073442,
+      "size": 3074007,
       "versions": [
         {
           "version": "3.8.15",
           "buildVersion": "3.8.15",
-          "date": "2026-12-05T05:58:10Z",
-          "localizedDescription": "[pre-release] **Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1).",
+          "date": "2026-12-14T02:54:47Z",
+          "localizedDescription": "[pre-release] **Commit:** [5c4900e1f20d802c043646f55c93c66dcd131db0](https://github.com/LiveContainer/LiveContainer/commit/5c4900e1f20d802c043646f55c93c66dcd131db0)\n**Message:** fix #1794\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/49201207089/attempts/1).",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "size": 3073442,
+          "size": 3074007,
           "minOSVersion": "15.0"
         },
         {
