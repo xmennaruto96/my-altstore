@@ -226,5 +226,11 @@
   "version": "3.8.15",
   "build": "3.8.15",
   "minos": "15.0"
+ },
+ "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa|3073366|2026-12-18T16:08:59Z": {
+  "bundle": "com.kdt.livecontainer",
+  "version": "3.8.16",
+  "build": "3.8.16",
+  "minos": "15.0"
  }
 }
