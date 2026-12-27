@@ -112,19 +112,19 @@
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "tintColor": "#0784FC",
       "screenshotURLs": [],
-      "version": "3.8.16",
-      "versionDate": "2026-12-18T16:08:59Z",
-      "versionDescription": "[pre-release] **Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/50333973155/attempts/1).",
+      "version": "3.8.17",
+      "versionDate": "2026-12-27T09:31:48Z",
+      "versionDescription": "[pre-release] **Commit:** [253799adc4e728aa5fa12920177de5d5b3d9cfdb](https://github.com/LiveContainer/LiveContainer/commit/253799adc4e728aa5fa12920177de5d5b3d9cfdb)\n**Message:** allow managing add-ons in non primary lc\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52088224297/attempts/1).",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-      "size": 3073366,
+      "size": 3081712,
       "versions": [
         {
-          "version": "3.8.16",
-          "buildVersion": "3.8.16",
-          "date": "2026-12-18T16:08:59Z",
-          "localizedDescription": "[pre-release] **Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/50333973155/attempts/1).",
+          "version": "3.8.17",
+          "buildVersion": "3.8.17",
+          "date": "2026-12-27T09:31:48Z",
+          "localizedDescription": "[pre-release] **Commit:** [253799adc4e728aa5fa12920177de5d5b3d9cfdb](https://github.com/LiveContainer/LiveContainer/commit/253799adc4e728aa5fa12920177de5d5b3d9cfdb)\n**Message:** allow managing add-ons in non primary lc\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52088224297/attempts/1).",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "size": 3073366,
+          "size": 3081712,
           "minOSVersion": "15.0"
         },
         {
