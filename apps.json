@@ -112,19 +112,19 @@
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "tintColor": "#0784FC",
       "screenshotURLs": [],
-      "version": "3.8.17",
-      "versionDate": "2026-12-27T09:31:48Z",
-      "versionDescription": "[pre-release] **Commit:** [253799adc4e728aa5fa12920177de5d5b3d9cfdb](https://github.com/LiveContainer/LiveContainer/commit/253799adc4e728aa5fa12920177de5d5b3d9cfdb)\n**Message:** allow managing add-ons in non primary lc\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52088224297/attempts/1).",
+      "version": "3.8.18",
+      "versionDate": "2026-12-27T13:27:15Z",
+      "versionDescription": "[pre-release] **Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\n**Message:** allow add-on to set badge for a tab\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-      "size": 3081712,
+      "size": 3088770,
       "versions": [
         {
-          "version": "3.8.17",
-          "buildVersion": "3.8.17",
-          "date": "2026-12-27T09:31:48Z",
-          "localizedDescription": "[pre-release] **Commit:** [253799adc4e728aa5fa12920177de5d5b3d9cfdb](https://github.com/LiveContainer/LiveContainer/commit/253799adc4e728aa5fa12920177de5d5b3d9cfdb)\n**Message:** allow managing add-ons in non primary lc\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52088224297/attempts/1).",
+          "version": "3.8.18",
+          "buildVersion": "3.8.18",
+          "date": "2026-12-27T13:27:15Z",
+          "localizedDescription": "[pre-release] **Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\n**Message:** allow add-on to set badge for a tab\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "size": 3081712,
+          "size": 3088770,
           "minOSVersion": "15.0"
         },
         {
