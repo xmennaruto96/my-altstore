@@ -10,7 +10,7 @@
       "bundleIdentifier": "com.opa334.Dopamine-roothide",
       "developerName": "roothide",
       "subtitle": "roothide + Dopamine 3",
-      "localizedDescription": "roothide + Dopamine 3",
+      "localizedDescription": "Open-source integration of roothide and Dopamine 3.x",
       "iconURL": "https://raw.githubusercontent.com/roothide/Dopamine-roothide/3.x/Application/Dopamine/Assets.xcassets/AppIcon.appiconset/Icon-60%403x.png",
       "tintColor": "#14B290",
       "screenshotURLs": [],
@@ -33,7 +33,7 @@
           "version": "3.0.12-29",
           "buildVersion": "1",
           "date": "2026-10-29T14:31:49Z",
-          "localizedDescription": "1: fixed an issue where the messages app would lag\r\n\r\n2: update built-in sileo package",
+          "localizedDescription": "1: fixed an issue where the messages app would lag\n\n2: update built-in sileo package",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/29/Dopamine.ipa",
           "size": 55345060,
           "minOSVersion": "15.0"
@@ -42,7 +42,7 @@
           "version": "3.0.12-28",
           "buildVersion": "1",
           "date": "2026-10-24T20:45:36Z",
-          "localizedDescription": "roothide Dopamine 3 is now released and open source on github for everyone:\r\n\r\nhttps://x.com/roothideDev/status/2114091036318564808",
+          "localizedDescription": "roothide Dopamine 3 is now released and open source on github for everyone:",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/28/Dopamine-2026-10-25_20-23-30.ipa",
           "size": 55497406,
           "minOSVersion": "15.0"
@@ -51,7 +51,7 @@
           "version": "2.4.9.27",
           "buildVersion": "1",
           "date": "2026-09-12T11:13:19Z",
-          "localizedDescription": "1: some improvements and fixes\r\n\r\n2: hide more jailbreak traces",
+          "localizedDescription": "1: some improvements and fixes\n\n2: hide more jailbreak traces",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/27/Dopamine.ipa",
           "size": 54863273,
           "minOSVersion": "15.0"
@@ -60,7 +60,7 @@
           "version": "2.4.9.26",
           "buildVersion": "1",
           "date": "2026-09-07T08:45:39Z",
-          "localizedDescription": "1: fix state consistency issues\r\n\r\n2: fix library trusting issues (eg: UTM)\r\n\r\n3: hide more jailbreak traces",
+          "localizedDescription": "1: fix state consistency issues\n\n2: fix library trusting issues (eg: UTM)\n\n3: hide more jailbreak traces",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/26/Dopamine.ipa",
           "size": 54859511,
           "minOSVersion": "15.0"
@@ -69,7 +69,7 @@
           "version": "2.4.9.25",
           "buildVersion": "1",
           "date": "2026-06-12T09:35:45Z",
-          "localizedDescription": "1: add ios16.7.16 support\r\n\r\n2: add procursus(alt) repo by default\r\n\r\n3: hide more jailbreak traces",
+          "localizedDescription": "1: add ios16.7.16 support\n\n2: add procursus(alt) repo by default\n\n3: hide more jailbreak traces",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/25/Dopamine.ipa",
           "size": 54808488,
           "minOSVersion": "15.0"
@@ -78,7 +78,7 @@
           "version": "2.4.9.24",
           "buildVersion": "1",
           "date": "2026-04-23T03:00:30Z",
-          "localizedDescription": "1: fix jailbreaking/rebooting user space issues for ios15 arm64e devices.\r\n\r\n2: hide more jailbreak traces.",
+          "localizedDescription": "1: fix jailbreaking/rebooting user space issues for ios15 arm64e devices.\n\n2: hide more jailbreak traces.",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/24/Dopamine.ipa",
           "size": 54816344,
           "minOSVersion": "15.0"
@@ -87,7 +87,7 @@
           "version": "2.4.9.23",
           "buildVersion": "1",
           "date": "2026-04-19T16:59:42Z",
-          "localizedDescription": "1: fixed the issue where jailbreak status was not recognized after jailbreaking with an IPA signed by SideStore etc.\r\n\r\n2: hide more jailbreak traces\r\n\r\n***there is a bug in this version: kernel panic when rebooting userspace on ios15 arm64e devices***",
+          "localizedDescription": "1: fixed the issue where jailbreak status was not recognized after jailbreaking with an IPA signed by SideStore etc.\n\n2: hide more jailbreak traces\n\nthere is a bug in this version: kernel panic when rebooting userspace on ios15 arm64e devices",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/23/Dopamine.ipa",
           "size": 54815789,
           "minOSVersion": "15.0"
@@ -96,7 +96,7 @@
           "version": "2.4.9.22",
           "buildVersion": "1",
           "date": "2026-04-01T09:26:28Z",
-          "localizedDescription": "1: fixed an issue where web pages might fail to load in Lockdown Mode\r\n\r\n2: add DarkSword kernel exploit to support for iOS 15.8.7 (A9-A10) and iOS 16.7 - 16.7.15 (arm64)\r\n\r\n3: Installation via non-TrollStore methods (signed IPA file) is now supported\r\n\r\n4: fix an issue where `frida -f` might not work correctly on iOS 15.\r\n\r\n5: update built-in sileo and roothide manager packages\r\n\r\n6: other optimizations and improvements\r\n\r\n7: hide more jailbreak traces",
+          "localizedDescription": "1: fixed an issue where web pages might fail to load in Lockdown Mode\n\n2: add DarkSword kernel exploit to support for iOS 15.8.7 (A9-A10) and iOS 16.7 - 16.7.15 (arm64)\n\n3: Installation via non-TrollStore methods (signed IPA file) is now supported\n\n4: fix an issue where frida -f might not work correctly on iOS 15.\n\n5: update built-in sileo and roothide manager packages\n\n6: other optimizations and improvements\n\n7: hide more jailbreak traces",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/22/Dopamine.ipa",
           "size": 54798530,
           "minOSVersion": "15.0"
@@ -108,13 +108,13 @@
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer",
       "subtitle": "Run iOS apps without installing them",
-      "localizedDescription": "Run iOS apps without installing them",
+      "localizedDescription": "Run iOS apps without actually installing them!\n\nAn app launcher that runs iOS apps without actually installing them!",
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "tintColor": "#0784FC",
       "screenshotURLs": [],
       "version": "3.8.18",
       "versionDate": "2026-12-27T13:27:15Z",
-      "versionDescription": "[pre-release] > [!NOTE]\r\n> LiveContainer+SideStore ipa has been updated to fix the signing in issue\r\n> The fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\r\n\r\n**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\r\n**Message:** allow add-on to set badge for a tab\r\n\r\nThis is a nightly release [created automatically with GitHub Actions workflow](https:",
+      "versionDescription": "Pre-release\n\nCommit: 527ea7e\nMessage: allow add-on to set badge for a tab\n\nThis is a nightly release created automatically with GitHub Actions workflow.\n\nNotice\nLiveContainer+SideStore ipa has been updated to fix the signing in issue\nThe fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "size": 3088770,
       "versions": [
@@ -122,7 +122,7 @@
           "version": "3.8.18",
           "buildVersion": "3.8.18",
           "date": "2026-12-27T13:27:15Z",
-          "localizedDescription": "[pre-release] > [!NOTE]\r\n> LiveContainer+SideStore ipa has been updated to fix the signing in issue\r\n> The fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\r\n\r\n**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\r\n**Message:** allow add-on to set badge for a tab\r\n\r\nThis is a nightly release [created automatically with GitHub Actions workflow](https:",
+          "localizedDescription": "Pre-release\n\nCommit: 527ea7e\nMessage: allow add-on to set badge for a tab\n\nThis is a nightly release created automatically with GitHub Actions workflow.\n\nNotice\nLiveContainer+SideStore ipa has been updated to fix the signing in issue\nThe fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
           "size": 3088770,
           "minOSVersion": "15.0"
@@ -131,7 +131,7 @@
           "version": "3.8.0",
           "buildVersion": "3.8.0",
           "date": "2026-07-17T07:44:20Z",
-          "localizedDescription": "# \u26a0\ufe0fThis build is OUTDATED. Please use [nightly version](https://github.com/LiveContainer/LiveContainer/releases/tag/nightly) instead.\r\n\r\n# LiveContainer 3.8.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (`LiveContainer+SideStore.ipa`), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](ht",
+          "localizedDescription": "\u26a0\ufe0fThis build is OUTDATED. Please use nightly version instead.\n\nLiveContainer 3.8.0\n\nNew Features\n\nStorage Management\n\u2022 Added a new storage management view with a breakdown of app bundles, containers, temporary files, app group data, tweaks, and other files. (Hidden apps' size is included in \"other\" section until unlocked)\n\u2022 Added per-app storage details, including app bundle size, container sizes, and last-used date.\n\u2022 Added actions to clean temporary files and caches, including guest app caches and LiveContainer's own caches.\n\nMultiple LiveContainers\n\u2022 Added configurable launch priority for multiple LiveContainer instances, making shared-app shortcuts choose available instances in the order you prefer. (#1367)\n\nShare to Apps in LiveContainer\nAdded a share extension to LiveContainer. When you share a URL or a file from iOS's share sheet, LiveContainer will ask which app you would like to open the URL/file in, so the old share to LiveContainer shortcut method is no longer needed. When an ipa file is shared in this way, LiveContainer will ask if you want to install it in LiveContainer or in the built-in SideStore (if installed) (#1357)\n\nMultitasking\n\u2022 Added per-app multitask preferences. Each app can now follow the global setting, always launch in multitask mode, or avoid multitask mode. (#1208)\n\u2022 Improved multitask dock behavior: the dock can be made smaller, hidden more cleanly, and has improved padding. (#1228, #1250)\n\u2022 Added more multitask window animations and improved native-window scene handling.\n\u2022 URL schemes and open-url payloads can be passed to already-running multitask apps and native windows.\n\nJIT\n\u2022 Added StosDebug support as a JIT enabler.\n\nTweakLoader\nYou can now disable tweaks in the \"Tweaks\" page in LiveContainer's UI.\n\nImprovements\n\u2022 Added support for manually setting a container's IDFV. (#1194)\n\u2022 IDFV spoofing works even when Tweakloader is not loaded.\n\u2022 Reworked signing logic for tweaks and app installation, with multithreaded signing support.\n\u2026",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
           "size": 4707271,
           "minOSVersion": "15.0"
@@ -140,7 +140,7 @@
           "version": "3.7.2",
           "buildVersion": "3.7.2",
           "date": "2026-02-27T04:18:41Z",
-          "localizedDescription": "> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.7.0 and ",
+          "localizedDescription": "Bug Fixes\n\u2022 Fix an issue where built-in SideStore may freeze on launch (#1158)\n\u2022 Fix the ipa of another LiveContainer not generating in LiveContainer+SideStore builds after SideStore's massive codebase change (#1184)\n\u2022 Fix the new Launch App Shortcut does not work below iOS 18 (#1159)\n\u2022 The Launch App Shortcut now reports meaningful errors\n\u2022 Fix crash when using external container in multitasking mode\n\u2022 Fix process hangs when debugging multitask private apps\n\nNew Features\n\u2022 The \"Tap top of the view to scroll to top\" action can be passed through to multitasking guest apps.\n\nNotice\nThe standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\nTo install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use Impactor or iloader. See our installation guide for details.\n\nThis a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see 3.7.0 release note.",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
           "size": 4523860,
           "minOSVersion": "15.0"
@@ -149,7 +149,7 @@
           "version": "3.7.0",
           "buildVersion": "3.7.0",
           "date": "2026-02-19T03:17:54Z",
-          "localizedDescription": "# LiveContainer 3.7.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> We recommend installing LiveContainer + SideStore using [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\nHappy Spring Festival / Lunar New Year! After six months of development, we\u2019re excited to release",
+          "localizedDescription": "LiveContainer 3.7.0\nHappy Spring Festival / Lunar New Year! After six months of development, we\u2019re excited to release LiveContainer 3.7.0. This update introduces several powerful new features, including the Launch App Shortcut, iOS 26 JIT script support, external containers, native icon generation, and more.\n\nNew Features\n\nLaunch App Shortcut\nA new extension allows apps to launch instantly without opening the LiveContainer main interface (for apps that are not locked, hidden, or JIT-required). Once configured, the shortcut prepares the runtime environment and selects an available LiveContainer instance to launch the app directly.\n\nThis reduces extra relaunches and jumps and typically saves 1~2 seconds per launch.\n\nSee the setup guide for instructions.\n\nJIT\nSupport for iOS 26 JIT scripts has been added by @Vishram1123. Scripts can be configured in app-specific settings and loaded automatically on iOS 26+.\n\nThe \u201cStikDebug in another LiveContainer\u201d option has been fixed, allowing StikDebug to run within LiveContainer. When launching a JIT-required app, LiveContainer will automatically detect StikDebug, launch it in an available container, and pass all required parameters \u2014 including scripts \u2014 to enable JIT.\n\nIn addition, when enabling JIT for multitasked app, LiveContainer will prioritize launching StikDebug as a multitask app to save app slot usage. (TODO: this doesn\u2019t automatically minimize StikDebug after enabling JIT, might be added later)\n\nBe sure to convert StikDebug into a shared app before use.\n\nExternal Containers\nYou can now use external folders as app containers. This is useful if you want to manage app data through a file manager while still accessing it in LiveContainer, or if you want maintain container access when an app is shared.\n\nTo configure this, open:\n\nApp-Specific Settings \u2192 Select External Data Folder\n\nNative Icons\nLiveContainer now generates icons using native iOS libraries.\n\u2026",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa",
           "size": 4521039,
           "minOSVersion": "15.0"
@@ -158,7 +158,7 @@
           "version": "3.6.1",
           "buildVersion": "3.6.1",
           "date": "2025-08-19T04:15:32Z",
-          "localizedDescription": "# \u26a0\ufe0fThis version \u26a0\ufe0fREQUIRES\u26a0\ufe0f SideStore 0.6.2+ / AltStore 2.2.1+ to install.\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.6.0 and adds the following features. For more information, please see [3.6.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.6.0).\r\n\r\n- Fixed an issue where symbol offset caches were not reset after an iOS update, causing crashes. Fixes #765 #757 #760  \r\n- Fixed a bug where window controls could appear behind the ",
+          "localizedDescription": "\u26a0\ufe0fThis version \u26a0\ufe0fREQUIRES\u26a0\ufe0f SideStore 0.6.2+ / AltStore 2.2.1+ to install.\n\u2022 Fixed an issue where symbol offset caches were not reset after an iOS update, causing crashes. Fixes #765 #757 #760\n\u2022 Fixed a bug where window controls could appear behind the status bar if the app was terminated while in full-screen mode with the dock hidden. Fixes #742\n\u2022 Fixed an issue preventing the built-in SideStore from deactivating apps. Fixes #725\n\u2022 Fixed a problem where LiveContainer failed to locate certain symbols in dyld on iPad 7 running iOS 18.6. Fixes #746\n\u2022 Fixed a crash that could occur when LiveContainer attempted to check if another instance of LiveContainer was running. Fixes #751\n\u2022 Fixed an issue where LiveContainer tries to open private app in another LiveContainer if an app is running in the primary LiveContainer.\n\nNew Features\n\u2022 On iPad, LiveContainer will now only open a new window in full-screen mode if LiveContainer itself is already in full-screen mode.\n\u2022 The \"Fix File Picker and Local Notifications\" option has been split into three separate options: Fix File Picker, Fix Local Notifications, and Use LiveContainer's Bundle ID. Implements #739\n\nLocalization\n\u2022 Updated translations: Arabic, Japanese, Polish, and Brazilian Portuguese.\n\u2022 Added Korean translation, contributed by @Dr-Sauce.\n\nNotice\nThis a minor release that solves the following issues in version 3.6.0 and adds the following features. For more information, please see 3.6.0 release note.",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer.ipa",
           "size": 4232092,
           "minOSVersion": "15.0"
@@ -167,7 +167,7 @@
           "version": "3.6.0",
           "buildVersion": "3.6.0",
           "date": "2025-08-01T07:55:01Z",
-          "localizedDescription": "# \u26a0\ufe0fThis version \u26a0\ufe0fREQUIRES\u26a0\ufe0f SideStore 0.6.2+ / AltStore 2.2.1+ to install.\r\n>[!Note]\r\n> Yes, as heralded in the 3.5.0 release, and due to the removal of Store patching, SideStore 0.6.2+ / AltStore 2.2.1+ is required to install this version of LiveContainer. You can use \"Import/Refresh Certificate from AltStore/SideStore\" button to setup JIT-Less mode.\r\n\r\nThis version of LiveContainer focuses on quality-of-life improvements, new features such as app sorting and enhanced multitasking, as well as",
+          "localizedDescription": "\u26a0\ufe0fThis version \u26a0\ufe0fREQUIRES\u26a0\ufe0f SideStore 0.6.2+ / AltStore 2.2.1+ to install.\nThis version of LiveContainer focuses on quality-of-life improvements, new features such as app sorting and enhanced multitasking, as well as various bug fixes.\n\nNew Features\n\nNew Icon\n1. LiveContainer/LiveContainer2 now has a new HD icon and supports dark and tinted modes. By @m1337v.\n\nMultitasking\n1. A dock has been added for multitasking mode. The dock can be hidden by dragging it to the edge of the screen, and collapsed by tapping the collapse button. You can also resize the dock in the settings. By @boa-z.\n2. In windowed multitasking mode, you can now maximize or minimize windows using buttons on the new window bar. By @boa-z.\n3. When maximized, the window will occupy the safe area. Additionally, if the dock is collapsed, the entire window bar will be hidden, allowing the app to take up the full screen.\n4. You can now place the window bar at the bottom of the window.\n5. Windows will now automatically resize when the device is rotated.\n6. You can now choose whether to automatically exit Picture-in-Picture (PiP) mode when returning to LiveContainer. This option is available in the LiveContainer settings.\n7. The window hosting PiP is now automatically hidden, and is restored when dismissing PiP.\n\nApp Management\n1. You can now double-tap an app to quickly open its settings. By @m1337v.\n2. Apps can now be sorted by name (A\u2013Z, Z\u2013A), last opened date, installation date, or a custom order, allowing you to arrange them however you like. By @boa-z and @m1337v.\n3. You can now view an app's installation date and last launch date in its settings.\n\n[EXPERIMENTAL] Built-in SideStore\nThis experimental feature combines both LiveContainer and SideStore into a single app, saving one app slot for other standalone apps. You can try it out by downloading \"LiveContainer+SideStore.ipa\". Currently, SideStore itself, the refresh shortcut, and the widget are functional.\n\u2026",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.0/LiveContainer.ipa",
           "size": 4223004,
           "minOSVersion": "15.0"
@@ -176,7 +176,7 @@
           "version": "3.5.1",
           "buildVersion": "3.5.1",
           "date": "2025-06-16T06:26:06Z",
-          "localizedDescription": "# \u26a0\ufe0fThis version \u26a0\ufe0fREQUIRES\u26a0\ufe0f SideStore 0.6.0+ / AltStore 2.0+ to install.\r\n>[!NOTE]\r\n> This a minor release that solves the following issues in version 3.5.0. For more information, please see [3.5.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.5.0).\r\n\r\n# Improvement\r\nFix #590: We adopted a new method for relaunching LiveContainer which makes apps launch faster compared to 3.5.0. by @khanhduytran0\r\n\r\n# Bug Fix\r\nFix Liquid Glass option need to be toggled off and on ",
+          "localizedDescription": "\u26a0\ufe0fThis version \u26a0\ufe0fREQUIRES\u26a0\ufe0f SideStore 0.6.0+ / AltStore 2.0+ to install.\n\nImprovement\nFix #590: We adopted a new method for relaunching LiveContainer which makes apps launch faster compared to 3.5.0.\n\nBug Fix\nFix Liquid Glass option need to be toggled off and on in order to work. It's off by default now and you can toggle it on in iOS Settings -> Apps -> LiveContainer -> Enable Liquid Glass\n\nNotice\nThis a minor release that solves the following issues in version 3.5.0. For more information, please see 3.5.0 release note.",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.5.1/LiveContainer.ipa",
           "size": 2928772,
           "minOSVersion": "15.0"
@@ -185,7 +185,7 @@
           "version": "3.5.0",
           "buildVersion": "3.5.0",
           "date": "2025-06-15T14:26:24Z",
-          "localizedDescription": "# \u26a0\ufe0fThis version \u26a0\ufe0fREQUIRES\u26a0\ufe0f SideStore 0.6.0+ / AltStore 2.0+ to install.\r\n>[!Note]\r\n> We recommend using SideStore 0.6.2-20250420.25+ or AltStore 2.2.1+ to import your certificate directly, without needing to apply a patch when setting up JIT-Less mode.\r\n\r\nAfter two months of development, we're proud to announce the release of LiveContainer 3.5.0! This update brings powerful new features like multitasking and better ADP certificate support, along with several bug fixes, improvements, and new l",
+          "localizedDescription": "\u26a0\ufe0fThis version \u26a0\ufe0fREQUIRES\u26a0\ufe0f SideStore 0.6.0+ / AltStore 2.0+ to install.\nAfter two months of development, we're proud to announce the release of LiveContainer 3.5.0! This update brings powerful new features like multitasking and better ADP certificate support, along with several bug fixes, improvements, and new language translations.\n\nMultitasking\nOne of LiveContainer\u2019s main limitations has been the inability to open more than one app at a time. Our new multitasking feature addresses that.\n\nYou can now launch multiple apps simultaneously in in-app virtual windows. These windows can be resized, scaled, and even displayed using the native Picture-in-Picture (PiP) feature. On iPads, apps can run in native window mode, displaying each app in a separate system window.\n\nAnd if you wish, you can choose to run apps in multitasking mode by default in settings.\n\nTo use multitasking:\n1. Convert the app you want to multitask into a shared app.\n2. Hold its banner and tap \"Multitask\".\n\nADP Certificate Support\nLiveContainer now officially supports ADP development certificates. Thanks to PR #537 by @SoY0ung, LiveContainer uses the app group included in your .mobileprovision file, rather than hard-coded SideStore/AltStore app groups. This unlocks multitasking and other features.\n\niOS 26 Liquid Glass Support\nAlthough LiveContainer is currently built with iOS 18.2 SDK, we include an option to enable Liquid Glass for LiveContainer's UI if you have upgraded to iOS 26. You can find this option in iOS Settings-> Apps -> LiveContainer -> enable Liquid Glass.\n\nImprovements\n\u2022 Optimized app launching process for faster startup:\n  \u2022 No longer moves shared app data to a private folder.\n  \u2022 Uses a new method to override the main executable path, avoiding SIGSEGV signal handlers.\n  \u2022 Removed app lock and use container lock only.\n\u2022 Added .tipa support (#467). Note: this allows installing .tipa files, but does not mean the app will run properly without correct entitlements.\n\u2026",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.5.0/LiveContainer.ipa",
           "size": 2928946,
           "minOSVersion": "15.0"
@@ -194,7 +194,7 @@
           "version": "3.4.0",
           "buildVersion": "3.4.0",
           "date": "2025-04-20T10:41:31Z",
-          "localizedDescription": "# \u26a0\ufe0fThis version \u26a0\ufe0fREQUIRES\u26a0\ufe0f SideStore 0.6.0+ / AltStore 2.0+ to install.\r\n\r\nThis version improved app re-signing experience, add support for new JIT enablers, increased compatibility with relatively old apps and add translation for Arabic, French, German, Japanese, Portuguese and Swedish.\r\n\r\n>[!Note]\r\nLiveContainer has upgraded SDK version to 18.2, which breaks some apps that works on previous versions. Fortunately we have developed the \"Spoof SDK Version\" feature, forcing system libraries to ",
+          "localizedDescription": "\u26a0\ufe0fThis version \u26a0\ufe0fREQUIRES\u26a0\ufe0f SideStore 0.6.0+ / AltStore 2.0+ to install.\nThis version improved app re-signing experience, add support for new JIT enablers, increased compatibility with relatively old apps and add translation for Arabic, French, German, Japanese, Portuguese and Swedish.\n\nLiveContainer has upgraded SDK version to 18.2, which breaks some apps that works on previous versions. Fortunately we have developed the \"Spoof SDK Version\" feature, forcing system libraries to operate in the SDK version the app is built with. You can enable \"Spoof SDK Version\".\n\nNew Features\n\n1. New Re-Sign Strategy\nInstead of keeping track of expiration date, LiveContainer now directly ask iOS to determine whether the code signature is valid, which significantly decreases app re-sign rate. For now your apps will be re-signed only if their code signature is invalid, which probably happens when your certificate is expired (usually takes a year), or is revoked (when you reinstall SideStore/AltStore).\n\n2. Support for StikJIT(StikDebug), SideStore JIT\nStikJIT(StikDebug) is the newest on-device JIT enabler powered by idevice. You can now install it both as a standalone app or install it inside LiveContainer. See #265 item 5.8 for more information.\n\nSideStore has recently switched its backend to idevice and added on-device JIT support. For now its JIT URL Scheme has not been implemented so you have to manually enable JIT for LiveContainer.\n\n3. Spoof SDK version\nSpoofing SDK version forces system libraries to operate in the SDK version the app is built with. This fix works surprisingly well so we decided to enable it by default for newly installed apps. This fixes some old apps crashing because of the new SDK. We also removed the \"Bypass AssertBarrierOnQueue\" fix since the root cause is SDK version.\n\nFix #421 #422\n\n4. Support Import Certificate From SideStore\n\u2026",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.4.0/LiveContainer.ipa",
           "size": 2764540,
           "minOSVersion": "15.0"
@@ -206,13 +206,13 @@
       "bundleIdentifier": "com.SideStore.SideStore",
       "developerName": "SideStore Team",
       "subtitle": "Sideloading without a computer",
-      "localizedDescription": "Sideloading without a computer",
+      "localizedDescription": "SideStore is a fork of AltStore that doesn't require an AltServer.\n\nSideStore is an iOS application that allows you to sideload apps onto your iOS device with just your Apple ID. SideStore resigns apps with your personal development certificate, and then uses a specially designed VPN in order to trick iOS into installing them. SideStore will periodically \"refresh\" your apps in the background, to keep their normal 7-day development period from expiring.\n\nSideStore's goal is to provide an untethered sideloading experience. It's a community driven fork of AltStore, and has already implemented some of the community's most-requested features.",
       "iconURL": "https://raw.githubusercontent.com/SideStore/SideStore/develop/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "#BA19F4",
       "screenshotURLs": [],
       "version": "0.7.0-20261027.1507+cd260851",
       "versionDate": "2026-10-27T04:19:40Z",
-      "versionDescription": "[pre-release] This is an \u26a0\ufe0f **EXPERIMENTAL** \u26a0\ufe0f Nightly build for commit [cd260851ae99bf1fc946b123db24e89c8cd21dc6](https://github.com/SideStore/SideStore/commit/cd260851ae99bf1fc946b123db24e89c8cd21dc6).\n\nNightly builds are **extremely experimental builds only meant to be used by developers and beta testers. They often contain bugs and experimental features. Use at your own risk!**\n\n## Build Info\n\nBuilt at (UTC): `Tue Oct 27 04:19:32 2026`\nBuilt at (UTC date): `2026-10-27`\nCommit SHA: `cd260851ae99bf1fc946b1",
+      "versionDescription": "Pre-release\n\nThis is an \u26a0\ufe0f EXPERIMENTAL \u26a0\ufe0f Nightly build for commit cd26085.\n\nNightly builds are extremely experimental builds only meant to be used by developers and beta testers. They often contain bugs and experimental features. Use at your own risk!\n\nWhat's Changed:\n\u2022 Update SDK to 27.2 and runner to xcode-27",
       "downloadURL": "https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa",
       "size": 30681634,
       "versions": [
@@ -220,7 +220,7 @@
           "version": "0.7.0-20261027.1507+cd260851",
           "buildVersion": "0700",
           "date": "2026-10-27T04:19:40Z",
-          "localizedDescription": "[pre-release] This is an \u26a0\ufe0f **EXPERIMENTAL** \u26a0\ufe0f Nightly build for commit [cd260851ae99bf1fc946b123db24e89c8cd21dc6](https://github.com/SideStore/SideStore/commit/cd260851ae99bf1fc946b123db24e89c8cd21dc6).\n\nNightly builds are **extremely experimental builds only meant to be used by developers and beta testers. They often contain bugs and experimental features. Use at your own risk!**\n\n## Build Info\n\nBuilt at (UTC): `Tue Oct 27 04:19:32 2026`\nBuilt at (UTC date): `2026-10-27`\nCommit SHA: `cd260851ae99bf1fc946b1",
+          "localizedDescription": "Pre-release\n\nThis is an \u26a0\ufe0f EXPERIMENTAL \u26a0\ufe0f Nightly build for commit cd26085.\n\nNightly builds are extremely experimental builds only meant to be used by developers and beta testers. They often contain bugs and experimental features. Use at your own risk!\n\nWhat's Changed:\n\u2022 Update SDK to 27.2 and runner to xcode-27",
           "downloadURL": "https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa",
           "size": 30681634,
           "minOSVersion": "15.0"
@@ -229,7 +229,7 @@
           "version": "0.7.0-20260911.328+6032424a",
           "buildVersion": "0700",
           "date": "2026-09-15T11:12:49Z",
-          "localizedDescription": "## Build Info\r\n\r\nBuilt at (UTC): `Fri Sep 11 21:25:58 2026`\r\nBuilt at (UTC date): `2026-09-11`\r\nCommit SHA: `6032424a0e56c1c319762e786099bdd9186a238b`\r\nVersion: `0.7.0-20260911.328+6032424a`\r\n\r\n#### What's Changed:\r\n- **fixes for 503 during sign-in**: There were some changes from apple server side which broke 0.6.4 and prior versions and prevent them from signing into sidestore. This temporary version addresses the sign-in issue with 503 status code\r\n\r\n#### Full Changelog: [0.6.4...0.7.0-alpha](",
+          "localizedDescription": "What's Changed:\n\u2022 fixes for 503 during sign-in: There were some changes from apple server side which broke 0.6.4 and prior versions and prevent them from signing into sidestore. This temporary version addresses the sign-in issue with 503 status code",
           "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
           "size": 27770821,
           "minOSVersion": "15.0"
@@ -238,7 +238,7 @@
           "version": "0.6.4",
           "buildVersion": "0604",
           "date": "2026-09-09T17:59:48Z",
-          "localizedDescription": "# :x: DO NOT USE SIGN-IN IS BROKEN ON 0.6.4 AND BEFORE\r\n\r\n\r\n## Build Info\r\n\r\nBuilt at (UTC): `Wed Sep 09 17:59:46 2026`\r\nBuilt at (UTC date): `2026-09-09`\r\nCommit SHA: `f93a95c079057090bea355453ef24f6e8668dfa9`\r\nVersion: `0.6.4`\r\n\r\n#### What's Changed:\r\n- **Developer Portal in Settings**: Manage your Apple Developer App IDs, Provisioning Profiles, Certificates, Devices, and App Groups directly inside the app for both paid and free team types.\r\n- **Manual Profile Creation**: Paid developer accoun",
+          "localizedDescription": "DO NOT USE SIGN-IN IS BROKEN ON 0.6.4 AND BEFORE\n\nWhat's Changed:\n\u2022 Developer Portal in Settings: Manage your Apple Developer App IDs, Provisioning Profiles, Certificates, Devices, and App Groups directly inside the app for both paid and free team types.\n\u2022 Manual Profile Creation: Paid developer accounts can now create manual profiles on app without having to reach developer portal.\n\u2022 Certificate Management: Certificate CSR + create/revoke in developer portal, export, import, view all data including ASN1, keys, and much more metadata.\n\u2022 Full Two-Factor Authentication: Added support for SMS verification, Voice phone call in addition to trusted devices during login 2FA Challenge.\n\u2022 Cellular Refresh: Now one can enable cellular refresh with shortcuts to refresh on the go without waiting for wifi anytime anywhere (credits to @spidy123222)\n\u2022 Health Check: Newer dedicated Health Check section in settings to diagnose device and network communication issues quickly.\n\u2022 On-Device Anisette: Switched to on-device anisette data generation as the primary anisette data source of OTP requests during 2FA. No more need for Remote anisette servers.\n\u2022 App & Mach-O Inspector: Inspect any app's internal files, Mach-O binaries, and embedded provisioning profiles right from App Info.\n\u2022 Storage Explorer: Full view of all storage managed by the app and its sideloaded apps including caches, appgroups, tmp dirs, private documents dir etc.\n\u2022 Faster VPN peer auto-discovery: Parallel connection probing discovers your device on the local vpn network much faster by doing a parallel probe for device services like lockdown/rppairing ports.\n\u2022 Dual Connection Modes: Switch between LocalDevVPN/WireGuard and Remote servers as for loopback as required.\n\u2022 Account Config Export: Export and import your accounts and sources as .sideconf files for quick setup or migration.\n\u2022 Full Liquid-Glass support: Added smooth pill buttons, improved scroll animations, and fixed UI flickering in the My Apps tab.\n\u2026",
           "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa",
           "size": 27609918,
           "minOSVersion": "15.0"
@@ -247,7 +247,7 @@
           "version": "0.6.3",
           "buildVersion": "0603",
           "date": "2026-05-05T03:59:02Z",
-          "localizedDescription": "# \u26a0\ufe0f**Please Reinstall With [iloader](https://iloader.app/)**\u26a0\ufe0f\r\nIf you have updated to iOS 26.4+ and are receiving VPN errors.\r\n## What's Changed\r\n* Small fixes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1020\r\n* Fix expired Discord link in README.md by @Or3nges in https://github.com/SideStore/SideStore/pull/1101\r\n* Update error codes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1078\r\n* LocalDevVPN by @CelloSerenity in https://github.com/SideStore/SideSt",
+          "localizedDescription": "\u26a0\ufe0fPlease Reinstall With iloader\u26a0\ufe0f\nIf you have updated to iOS 26.4+ and are receiving VPN errors.\n\nWhat's Changed\n\u2022 Small fixes\n\u2022 Fix expired Discord link in README.md\n\u2022 Update error codes\n\u2022 LocalDevVPN\n\u2022 Sources: Update/Remove Sources from Trusted Sources\n\u2022 Adds StikDebug AltSource\n\u2022 Update pairing file help link in alert\n\u2022 Authentication rework\n\u2022 Update Trusted Sources\n\u2022 Update trustedapps.json\n\u2022 Update Trusted Sources\n\u2022 Feature: AppId customization during manual IPA install via \"My Apps\" screen\n\u2022 Fix issues profile/afc and use main profile issue\n\u2022 feat: add Mona to Trusted Sources\n\u2022 Fix widget not working & Only run turn off data shortcut when minimuxer is not ready and below 26.4\n\u2022 LC Source Update",
           "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
           "size": 28632252,
           "minOSVersion": "15.0"
@@ -256,7 +256,7 @@
           "version": "0.6.2",
           "buildVersion": "0602",
           "date": "2025-07-01T01:25:22Z",
-          "localizedDescription": "## Build Info\r\nBuilt at (UTC): `Tue Jul  1 01:20:17 2025`\r\nBuilt at (UTC date): `2025-07-01`\r\nCommit SHA: `685d9567752c6b7396304f8b64f0f713f52cf936`\r\nVersion: `0.6.2`\r\n\r\n## What's Changed\r\n* Rebase 2.0 wip by @nythepegasus in https://github.com/SideStore/SideStore/pull/794\r\n* [Refresh]: Remove install stuffs from refresh since in refresh should only renew provisioning profiles by @mahee96 in https://github.com/SideStore/SideStore/pull/846\r\n* [Settings]: Fix: DisableAppLimit switch reverting back",
+          "localizedDescription": "What's Changed\n\u2022 Rebase 2.0 wip\n\u2022 [Refresh]: Remove install stuffs from refresh since in refresh should only renew provisioning profiles\n\u2022 [Settings]: Fix: DisableAppLimit switch reverting back to off state even if on iOS where sparseRestore is not patched yet\n\u2022 Update trustedapps.json\n\u2022 [Backup]: Fix: update logic during install missed since override keyword was missing\n\u2022 Fix Repository App Previews\n\u2022 Feature: Bulk sources-add in sources screen with capability to stage them before persisting into database\n\u2022 Version 0.6.0: CoreData Migrations fix including xcdatamodels and xcmappingmodels\n\u2022 Feature: Render in-app update description as (full) markdown\n\u2022 fix: typo in hasUpdate comparison\n\u2022 Update SettingsViewController.swift\n\u2022 WIP: Fixes for migration issues when migrating from 0.5.9 to 0.6.0\n\u2022 Fix typo \"levaraging\" -> \"leveraging\"\n\u2022 Added StosVPN to the EM Proxy part.\n\u2022 StosVPN-integration: Removed em_proxy and EmotionalDamage module in favour of stosVPN\n\u2022 Disable minimuxer ready check which shows NO WIFI/VPN error since stosVPN can work on cellular too\n\u2022 Add iOS 17.4+ JIT and mounting\n\u2022 Add export certificate feature\n\u2022 Feat: Add Pairing File Export URL callback and replace Wireguard with StosVPN\n\u2022 Change front-facing references to AltStore\n\u2022 Update OperationError.swift for idevice_pair\n\u2022 Add import/export certificate feature\n\u2022 Fix pairing file doc link\n\u2022 Add option for using main bundle's profile for app extensions, update AltSign & libmd\n\u2022 Use main profile when refreshing",
           "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.2/SideStore.ipa",
           "size": 28873303,
           "minOSVersion": "15.0"
@@ -265,7 +265,7 @@
           "version": "0.6.1",
           "buildVersion": "0601",
           "date": "2025-04-09T05:13:15Z",
-          "localizedDescription": "## Changelog\r\n\r\nIt's spring already? Here's a new update that should fix migration issues from 0.5.9/0.5.10 and an expiration bug. Happy sideloading!\r\n\r\n## Build Info\r\n\r\nBuilt at (UTC): `Wed Apr  9 05:11:28 2025`\r\nBuilt at (UTC date): `2025-04-09`\r\nCommit SHA: `2b71c36ace946bdcc39fe02918a0da71ff91016c`\r\nVersion: `0.6.1`\r\n\r\n## What's Changed\r\n* fix: typo in hasUpdate comparison by @l2dy in https://github.com/SideStore/SideStore/pull/900\r\n* Update SettingsViewController.swift by @neoarz in https:/",
+          "localizedDescription": "Changelog\nIt's spring already? Here's a new update that should fix migration issues from 0.5.9/0.5.10 and an expiration bug. Happy sideloading!\n\nWhat's Changed\n\u2022 fix: typo in hasUpdate comparison\n\u2022 Update SettingsViewController.swift\n\u2022 Fixes for migration issues when migrating from 0.5.9 to 0.6.0\n\u2022 Fix typo \"levaraging\" -> \"leveraging\"\n\u2022 Added StosVPN to the EM Proxy part.",
           "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.1/SideStore.ipa",
           "size": 26436952,
           "minOSVersion": "15.0"
@@ -274,7 +274,7 @@
           "version": "0.6.0",
           "buildVersion": "6000",
           "date": "2025-03-08T20:08:22Z",
-          "localizedDescription": "<!-- NOTE: to reset SideSource cache, go to `https://apps.sidestore.io/reset-cache/nightly/<sidesource key>`. This is not included in the GitHub Action since it makes draft releases so they can be edited and have a changelog. -->\r\n## Changelog\r\n\r\nIt\u2019s March and we have some big changes. We\u2019ve finally included altstore 2.0 changes into SideStore. So you will get all the benefits of that and also some fixes in SideStore. Enjoy!\r\n\r\n## Build Info\r\n\r\nBuilt at (UTC): `Sat Mar  8 18:42:25 2025`\r\nBuilt ",
+          "localizedDescription": "Changelog\nIt\u2019s March and we have some big changes. We\u2019ve finally included altstore 2.0 changes into SideStore. So you will get all the benefits of that and also some fixes in SideStore. Enjoy!\n\nWhat's Changed\n\u2022 Altstore 2.0 changes in https://github.com/SideStore/SideStore/pull/794\n\u2022 [Refresh]: Remove install stuffs from refresh since in refresh should only renew provisioning profiles\n\u2022 [Settings]: Fix: DisableAppLimit switch reverting back to off state even if on iOS where sparseRestore is not patched yet\n\u2022 [Backup]: Fix: update logic during install missed since override keyword was missing\n\u2022 Feature: Bulk sources-add in sources screen with capability to stage them before persisting into database\n\u2022 Feature: Render in-app update description as (full) markdown",
           "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.0/SideStore.ipa",
           "size": 26349555,
           "minOSVersion": "15.0"
@@ -292,7 +292,7 @@
           "version": "0.5.9",
           "buildVersion": "1",
           "date": "2024-12-24T13:56:03Z",
-          "localizedDescription": "We got another update, just in time for Christmas! (depending on where you live)\r\n\r\nBefore we bring in 0.6.0 with AltStore 2.0 fully merged, consider this as a point update for all the fun things we made before it!\r\n\r\n## What's Changed\r\n* feat: show custom anisette server list if set by @moonsn in https://github.com/SideStore/SideStore/pull/717\r\n* Fix for Refresh Operation causing renewal/install of provisioning profiles for removed app extensions by @mahee96 in https://github.com/SideStore/Side",
+          "localizedDescription": "We got another update, just in time for Christmas! (depending on where you live)\n\nBefore we bring in 0.6.0 with AltStore 2.0 fully merged, consider this as a point update for all the fun things we made before it!\n\nWhat's Changed\n\u2022 feat: show custom anisette server list if set\n\u2022 Fix for Refresh Operation causing renewal/install of provisioning profiles for removed app extensions\n\u2022 Fix-regression: restored update-check logic(2a392dd) in InstalledApp.swift which was dropped in (1713fcc)\n\u2022 xcode: Debug dylib support is still broken in iOS 18 causing \"No Entry Point Found. checked(null)\"\n\u2022 refresh-app: enhanced error logging when app extension validation check fails\n\u2022 diagnostics: improved error logging for OperationError.invalidParameters\n\u2022 -[cleanup]: restore changes dropped from altstore-1.6.3 merge by 1713fcc\n\u2022 Add missing = sign\n\u2022 minor fixes for Remove Refreshed.ipa removal and posting from background thread\n\u2022 Diagnostics & cleanup: Added diagnostics for RefreshAppOperation failure and removed stale entries in pbxproj\n\u2022 Partial-Fix for #723: Error on refresh operation must be set on self.context instead of group.context\n\u2022 Background and shortcut refresh fix - remove only excess extensions from new package during install\n\u2022 Widgets-Fix: Ported Widget compatibility for ios 18+ from altstore\n\u2022 Update message about Disable Idle Timeout setting\n\u2022 Change gitignore, add package.resolve\n\u2022 Twitter Updates & Email Support\n\u2022 -[xcode]: revert enabling debug dylib support for widgets\n\u2022 Fix: update sign-in screen toast text color to be primary color\n\u2022 - Fix: DatabaseManager.migrateDatabaseToAppGroupIfNeeded() src and dest for replaceItemAt() cannot be same\n\u2022 -[Feature]: client-side: Anisette server fallback impl when current server is unreachable\n\u2022 - Fix: Anisette-server-fallback: Try currently selected server first\n\u2022 - Fix: refresh(): app was being accessed after de-alloc causing EXC_BREAKPOINT\n\u2026",
           "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.5.9/SideStore.ipa",
           "size": 9266547,
           "minOSVersion": "14.0"
@@ -301,7 +301,7 @@
           "version": "0.5.8",
           "buildVersion": "1",
           "date": "2024-09-07T18:42:54Z",
-          "localizedDescription": "## What's Changed\r\n* UI Improvements for the Anisette Servers View. by @0-Blu in https://github.com/SideStore/SideStore/pull/672\r\n* Added more feedback options. by @0-Blu in https://github.com/SideStore/SideStore/pull/673\r\n* Fix SideJITServer Support for iOS 17+ by @stossy11 in https://github.com/SideStore/SideStore/pull/674\r\n* Makes revoking optional by @junepark678 in https://github.com/SideStore/SideStore/pull/675\r\n* Better pairing file info by @bogotesr in https://github.com/SideStore/SideSt",
+          "localizedDescription": "What's Changed\n\u2022 UI Improvements for the Anisette Servers View.\n\u2022 Added more feedback options.\n\u2022 Fix SideJITServer Support for iOS 17+\n\u2022 Makes revoking optional\n\u2022 Better pairing file info\n\u2022 Selective app extension removal\n\u2022 legal: developer's certificate of origin 1.1",
           "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.5.8/SideStore.ipa",
           "size": 9351984,
           "minOSVersion": "14.0"
@@ -313,13 +313,13 @@
       "bundleIdentifier": "com.roooot.lara",
       "developerName": "rooootdev",
       "subtitle": "lara",
-      "localizedDescription": "lara",
+      "localizedDescription": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.\n\nA customization toolbox that utilizes DarkSword. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.\n\niOS 16.7.2 has been tested on A12 (iPhone XS Max). Other iOS 16.x versions may also work, but have not been tested yet.",
       "iconURL": "https://raw.githubusercontent.com/rooootdev/lara/main/lara/other/media.xcassets/AppIcon.appiconset/square.png",
       "tintColor": "#C013F5",
       "screenshotURLs": [],
       "version": "0.2",
       "versionDate": "2026-09-25T21:21:54Z",
-      "versionDescription": "[pre-release] lara nightly build\n\nLast 12 hours commits:\n\n- 879e3fa Update README.md (roooot)",
+      "versionDescription": "Pre-release\n\nlara nightly build\n\nLast 12 hours commits:\n\n\u2022 Update README.md (roooot)",
       "downloadURL": "https://github.com/rooootdev/lara/releases/download/nightly/lara.ipa",
       "size": 6928809,
       "versions": [
@@ -327,7 +327,7 @@
           "version": "0.2",
           "buildVersion": "Release",
           "date": "2026-09-25T21:21:54Z",
-          "localizedDescription": "[pre-release] lara nightly build\n\nLast 12 hours commits:\n\n- 879e3fa Update README.md (roooot)",
+          "localizedDescription": "Pre-release\n\nlara nightly build\n\nLast 12 hours commits:\n\n\u2022 Update README.md (roooot)",
           "downloadURL": "https://github.com/rooootdev/lara/releases/download/nightly/lara.ipa",
           "size": 6928809,
           "minOSVersion": "16.0"

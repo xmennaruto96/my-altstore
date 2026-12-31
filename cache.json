@@ -53,12 +53,6 @@
   "build": "1",
   "minos": "15.0"
  },
- "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa|4797973|2026-11-08T09:11:52Z": {
-  "bundle": "com.kdt.livecontainer",
-  "version": "3.8.13",
-  "build": "3.8.13",
-  "minos": "15.0"
- },
  "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa|4707271|2026-07-17T07:44:09Z": {
   "bundle": "com.kdt.livecontainer",
   "version": "3.8.0",
@@ -190,54 +184,6 @@
   "version": "0.1",
   "build": "Release",
   "minos": "16.0"
- },
- "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa|4800179|2026-11-15T14:10:10Z": {
-  "bundle": "com.kdt.livecontainer",
-  "version": "3.8.14",
-  "build": "3.8.14",
-  "minos": "15.0"
- },
- "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa|4800476|2026-11-20T13:13:06Z": {
-  "bundle": "com.kdt.livecontainer",
-  "version": "3.8.14",
-  "build": "3.8.14",
-  "minos": "15.0"
- },
- "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa|5042401|2026-11-20T15:07:23Z": {
-  "bundle": "com.kdt.livecontainer",
-  "version": "3.8.14",
-  "build": "3.8.14",
-  "minos": "15.0"
- },
- "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa|5042963|2026-11-27T08:54:38Z": {
-  "bundle": "com.kdt.livecontainer",
-  "version": "3.8.14",
-  "build": "3.8.14",
-  "minos": "15.0"
- },
- "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa|3073442|2026-12-05T05:58:10Z": {
-  "bundle": "com.kdt.livecontainer",
-  "version": "3.8.15",
-  "build": "3.8.15",
-  "minos": "15.0"
- },
- "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa|3074007|2026-12-14T02:54:47Z": {
-  "bundle": "com.kdt.livecontainer",
-  "version": "3.8.15",
-  "build": "3.8.15",
-  "minos": "15.0"
- },
- "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa|3073366|2026-12-18T16:08:59Z": {
-  "bundle": "com.kdt.livecontainer",
-  "version": "3.8.16",
-  "build": "3.8.16",
-  "minos": "15.0"
- },
- "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa|3081712|2026-12-27T09:31:48Z": {
-  "bundle": "com.kdt.livecontainer",
-  "version": "3.8.17",
-  "build": "3.8.17",
-  "minos": "15.0"
  },
  "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa|3088770|2026-12-27T13:27:15Z": {
   "bundle": "com.kdt.livecontainer",
