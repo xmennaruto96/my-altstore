@@ -2,18 +2,26 @@ name: Update source
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "17 */6 * * *"   # not on the hour, when GitHub is busiest
   workflow_dispatch:
+  push:                      # run right away after you change the script
+    branches: [main]
+    paths: ["*.py"]
 
 permissions:
   contents: write
 
+# never two runs at once
+concurrency:
+  group: update-source
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: python update.py
@@ -25,4 +33,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add apps.json cache.json
-          git diff --staged --quiet || (git commit -m "Update apps.json" && git push)
+          git diff --staged --quiet && exit 0
+          git commit -m "Update apps.json"
+          git pull --rebase
+          git push
