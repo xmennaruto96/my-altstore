@@ -4,7 +4,9 @@ Version, build number, bundle ID and minimum iOS are read from each IPA's own
 Info.plist (via HTTP range requests, so the IPA is not fully downloaded), so
 the source can never disagree with the file AltStore downloads.
 """
-import io, json, os, plistlib, re, sys, time, urllib.error, urllib.request, zipfile
+import base64, io, json, os, plistlib, re, sys, time, urllib.error, urllib.request, zipfile
+
+from text_cleaner import app_description, release_notes
 
 # ---- config -------------------------------------------------------------
 SOURCE = {
@@ -17,6 +19,7 @@ SOURCE = {
 MAX_VERSIONS = 10           # newest N distinct builds kept per app
 INCLUDE_PRERELEASES = True  # nightly / alpha / beta builds
 
+# optional per app: "description": "..." replaces the text taken from its GitHub page
 # an app's "icon" is a URL; the SOURCE icon is icons/generic.png from your own repo
 APPS = [
     {
@@ -66,6 +69,7 @@ APPS = [
 
 TOKEN = os.environ.get("GITHUB_TOKEN")
 CACHE_FILE = "cache.json"
+APPS_FILE = "apps.json"
 BLOCK = 256 * 1024
 
 
@@ -75,7 +79,7 @@ def http(url, headers=None, tries=3):
         try:
             return urllib.request.urlopen(urllib.request.Request(url, headers=headers or {}), timeout=60)
         except urllib.error.HTTPError as e:
-            if e.code in (403, 429) and "api.github.com" in url:
+            if e.code in (404, 410) or (e.code in (403, 429) and "api.github.com" in url):
                 raise
             last = e
         except Exception as e:
@@ -172,7 +176,35 @@ def generic_icon():
     return f"https://raw.githubusercontent.com/{repo}/{branch}/icons/generic.png"
 
 
-def build_app(cfg, cache):
+def describe(cfg, old):
+    """What the app is: its GitHub About line, README introduction and features."""
+    if cfg.get("description"):
+        return cfg["description"]
+    url = f"https://api.github.com/repos/{cfg['repo']}"
+    try:
+        about = gh(url).get("description") or ""
+        try:
+            readme = base64.b64decode(gh(f"{url}/readme")["content"]).decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code != 404:  # 404: there is no README
+                raise
+            readme = ""
+        return app_description(about, readme) or cfg["subtitle"]
+    except Exception as e:
+        print(f"  description not updated: {e}")
+        return old.get("localizedDescription") or cfg["subtitle"]
+
+
+def version_notes(rel):
+    """What changed in this version."""
+    notes = release_notes(rel.get("body") or "", limit=2000) or "No release notes for this version."
+    return f"Pre-release\n\n{notes}" if rel["prerelease"] else notes
+
+
+def build_app(cfg, cache, used, old):
+    """Returns the app and the problems. `old` is the app as it is in apps.json now."""
+    published = {v["downloadURL"]: v for v in old.get("versions", [])}
+    problems = []
     rels = gh(f"https://api.github.com/repos/{cfg['repo']}/releases?per_page=30")
     cands = []
     for rel in rels:
@@ -193,35 +225,40 @@ def build_app(cfg, cache):
             try:
                 info = read_info(asset["browser_download_url"])
             except Exception as e:
-                print(f"  skip {cfg['repo']} {rel['tag_name']}: cannot read IPA ({e})")
+                problems.append(f"{rel['tag_name']}: cannot read IPA ({e})")
+                # a hiccup must not take a version away that is already in the source
+                kept = published.get(asset["browser_download_url"])
+                if kept and kept["version"] not in seen:
+                    seen.add(kept["version"])
+                    versions.append(kept)
                 continue
             cache[key] = info
+        used.add(key)
         if info["bundle"] != cfg["bundle_id"]:
             print(f"  skip {cfg['repo']} {rel['tag_name']}: bundle ID {info['bundle']} != {cfg['bundle_id']}")
             continue
         if info["version"] in seen:  # e.g. "alpha" and "0.7.0-alpha" = same commit
             continue
         seen.add(info["version"])
-        notes = (rel.get("body") or "").strip()[:500] or rel.get("name") or rel["tag_name"]
         versions.append({
             "version": info["version"],
             "buildVersion": info["build"],
             "date": date,
-            "localizedDescription": ("[pre-release] " if rel["prerelease"] else "") + notes,
+            "localizedDescription": version_notes(rel),
             "downloadURL": asset["browser_download_url"],
             "size": asset["size"],
             "minOSVersion": info["minos"] or "15.0",
         })
     if not versions:
-        return None
+        return None, problems
     latest = versions[0]
     icon = generic_icon() if cfg["icon"] == "generic" else cfg["icon"]
-    return {
+    app = {
         "name": cfg["name"],
         "bundleIdentifier": cfg["bundle_id"],
         "developerName": cfg["developer"],
         "subtitle": cfg["subtitle"],
-        "localizedDescription": cfg["subtitle"],
+        "localizedDescription": describe(cfg, old),
         "iconURL": icon,
         "tintColor": cfg["tint"],
         "screenshotURLs": [],
@@ -234,35 +271,51 @@ def build_app(cfg, cache):
         # newer format (full history)
         "versions": versions,
     }
+    return app, problems
+
+
+def load(path):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def save(path, data, indent):
+    # written in one go: a run that is stopped halfway leaves the old file
+    with open(path + ".new", "w") as f:
+        json.dump(data, f, indent=indent)
+    os.replace(path + ".new", path)
 
 
 def main():
-    try:
-        cache = json.load(open(CACHE_FILE))
-    except Exception:
-        cache = {}
-    apps = []
+    cache = load(CACHE_FILE)
+    before = {a["bundleIdentifier"]: a for a in load(APPS_FILE).get("apps", [])}
+    apps, used, failed = [], set(), False
     for cfg in APPS:
         print(cfg["repo"])
+        old = before.get(cfg["bundle_id"], {})
         try:
-            a = build_app(cfg, cache)
+            app, problems = build_app(cfg, cache, used, old)
         except Exception as e:
-            print(f"  failed: {e}")
-            continue
-        if a:
-            apps.append(a)
-            print(f"  latest {a['version']}  ({len(a['versions'])} versions)")
-        else:
-            print("  no usable builds")
-    with open(CACHE_FILE, "w") as f:
-        json.dump(cache, f, indent=1)
-    with open("apps.json", "w") as f:
-        src = {**SOURCE}
-        if generic_icon():
-            src["iconURL"] = generic_icon()
-        json.dump({**src, "apps": apps, "news": []}, f, indent=2)
-    print(f"wrote apps.json with {len(apps)} apps")
-    if len(apps) != len(APPS):
+            app, problems = None, [str(e)]
+        if not app:
+            problems.append("no usable builds" + (", kept what was there" if old else ""))
+            app = old
+            used.update(k for k in cache if k.startswith(f"https://github.com/{cfg['repo']}/"))
+        for p in problems:
+            failed = True
+            print(f"::warning title={cfg['name']}::{p}")  # shown on the run's page
+        if app:
+            apps.append(app)
+            print(f"  latest {app['version']}  ({len(app['versions'])} versions)")
+
+    save(CACHE_FILE, {k: v for k, v in cache.items() if k in used}, 1)
+    icon = {"iconURL": generic_icon()} if generic_icon() else {}
+    save(APPS_FILE, {**SOURCE, **icon, "apps": apps, "news": []}, 2)
+    print(f"wrote {APPS_FILE} with {len(apps)} apps")
+    if failed:
         sys.exit(1)  # make a partial failure visible in Actions
 
 
