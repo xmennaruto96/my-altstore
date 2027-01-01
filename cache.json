@@ -190,5 +190,11 @@
   "version": "3.8.19",
   "build": "3.8.19",
   "minos": "15.0"
+ },
+ "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa|57269007|2027-01-01T04:34:36Z": {
+  "bundle": "com.opa334.Dopamine-roothide",
+  "version": "3.0.13-31",
+  "build": "1",
+  "minos": "15.0"
  }
 }

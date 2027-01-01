@@ -14,12 +14,21 @@
       "iconURL": "https://raw.githubusercontent.com/roothide/Dopamine-roothide/3.x/Application/Dopamine/Assets.xcassets/AppIcon.appiconset/Icon-60%403x.png",
       "tintColor": "#14B290",
       "screenshotURLs": [],
-      "version": "3.0.13-30",
-      "versionDate": "2026-11-06T02:18:04Z",
-      "versionDescription": "bug fixes and stability enhancements",
-      "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
-      "size": 55348740,
+      "version": "3.0.13-31",
+      "versionDate": "2027-01-01T04:28:29Z",
+      "versionDescription": "1: add new year icons\n\n2: bug fixes and stability enhancements",
+      "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
+      "size": 57269007,
       "versions": [
+        {
+          "version": "3.0.13-31",
+          "buildVersion": "1",
+          "date": "2027-01-01T04:28:29Z",
+          "localizedDescription": "1: add new year icons\n\n2: bug fixes and stability enhancements",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
+          "size": 57269007,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.0.13-30",
           "buildVersion": "1",
